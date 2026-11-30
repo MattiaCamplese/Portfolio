@@ -68,8 +68,8 @@ export const projects: Project[] = [
     description:
       "Piattaforma per gilde e community di World of Warcraft Classic: calendario raid, iscrizioni con approvazione del raid leader, soft reserve e DKP con aste. Login con Battle.net (OAuth) e gestione di main e alt sullo stesso account, bot Discord con bacheche e approvazioni interattive, ledger DKP append-only con operazioni atomiche e import/export dagli addon di gioco (Gargul, CLM). In produzione, con test automatici su database reale (PGlite).",
     tags: ["React 19", "TypeScript", "TanStack Query", "Zustand", "Tailwind CSS", "Hono", "Drizzle", "PostgreSQL", "Battle.net OAuth", "Discord API"],
-    url: "https://wow-looter-frontend.vercel.app/",
-    note: "Accesso con un account Battle.net",
+    url: "https://wow-looter-frontend.vercel.app/login?demo=1",
+    note: "Demo in sola lettura: il link entra subito come ospite, senza account",
   },
   {
     title: "Data Analyzer",
