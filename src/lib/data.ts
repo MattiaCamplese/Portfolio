@@ -38,7 +38,7 @@ export const experiences: Experience[] = [
       "Sviluppo di funzionalità frontend in React e TypeScript per CyberSonar, piattaforma di cybersecurity per l'analisi del rischio dei domini (vulnerabilità, data leak, servizi esposti), usata da oltre 400 aziende clienti.",
       "Progettazione e sviluppo di Orbit Map, componente React + TypeScript riutilizzabile per esplorare gerarchie complesse un nodo alla volta: rendering SVG senza librerie grafiche, raggruppamento automatico di centinaia di nodi, navigazione da tastiera, tema chiaro/scuro e layout adattivo.",
       "Gestione dei dati lato server con TanStack Query e dello stato client con Zustand; interfacce realizzate con shadcn/ui e Tailwind CSS.",
-      "Interventi full stack sulle API (Hono, Drizzle ORM, PostgreSQL) a supporto delle funzionalità sviluppate.",
+      "Sviluppo full stack delle API su AWS Lambda (Hono, Drizzle ORM, PostgreSQL) che collegano frontend e backend.",
       "Sviluppo assistito da AI (agenti AI, Copilot) integrato nel lavoro quotidiano, con revisione del codice generato.",
     ],
   },
@@ -107,7 +107,7 @@ export const stackGroups: StackGroup[] = [
     label: "Stato e dati",
     items: ["TanStack Query", "Zustand", "React Hook Form", "Zod", "REST", "JWT", "Recharts"],
   },
-  { label: "Backend", items: ["Node.js", "Hono", "Express", "PHP", "Laravel", "Drizzle ORM"] },
+  { label: "Backend", items: ["Node.js", "Hono", "AWS Lambda", "Express", "PHP", "Laravel", "Drizzle ORM"] },
   { label: "Database", items: ["PostgreSQL", "MySQL"] },
   { label: "Strumenti", items: ["Git", "Vite", "Docker", "Postman", "NocoBase", "Agenti AI", "Copilot"] },
 ];

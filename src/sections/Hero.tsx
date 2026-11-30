@@ -15,9 +15,10 @@ export function Hero() {
             Frontend Developer
           </p>
           <p className="mt-8 max-w-2xl text-zinc-400 leading-relaxed">
-            Frontend Developer specializzato in React e TypeScript. Da settembre 2026 sviluppo
-            CyberSonar, piattaforma di cybersecurity in produzione usata da oltre 400 aziende
-            clienti. Lavoro con un flusso di sviluppo assistito da AI, mantenendo il controllo e la
+            Frontend Developer specializzato in React e TypeScript, con esperienza full stack. Da
+            settembre 2026 sviluppo CyberSonar, piattaforma di cybersecurity in produzione usata da
+            oltre 400 aziende clienti: interfacce React e funzioni AWS Lambda che collegano frontend e
+            backend. Lavoro con un flusso di sviluppo assistito da AI, mantenendo il controllo e la
             revisione del codice prodotto. Dai ruoli operativi porto priorità chiare, attenzione al
             dettaglio e orientamento alla consegna.
           </p>
