@@ -1,4 +1,4 @@
-import { ExternalLink, ArrowRight, KeyRound } from "lucide-react";
+import { ExternalLink, ArrowRight, KeyRound, Info } from "lucide-react";
 
 import { Section } from "@/components/Section";
 import { projects } from "@/lib/data";
@@ -9,7 +9,7 @@ export function Projects() {
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <div className="mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-50">Progetti</h2>
-          <p className="mt-2 text-zinc-500">3 deploy live</p>
+          <p className="mt-2 text-zinc-500">{projects.length} deploy live</p>
         </div>
         <div className="grid md:grid-cols-2 gap-5">
           {projects.map((project) => (
@@ -45,6 +45,12 @@ export function Projects() {
                       </span>
                     ))}
                   </div>
+                </div>
+              )}
+              {project.note && (
+                <div className="mt-5 flex items-start gap-2 rounded-lg border border-white/8 bg-white/3 px-3 py-2.5">
+                  <Info className="w-3.5 h-3.5 mt-0.5 shrink-0 text-zinc-500" />
+                  <span className="text-xs text-zinc-400">{project.note}</span>
                 </div>
               )}
               <div className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-orange-500">

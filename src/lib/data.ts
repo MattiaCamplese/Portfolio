@@ -12,6 +12,8 @@ export type Project = {
   tags: string[];
   url: string;
   credentials?: { label: string; value: string }[];
+  /** Nota sull'accesso alla demo (es. login esterno), mostrata sotto i tag */
+  note?: string;
 };
 
 export type StackGroup = {
@@ -61,6 +63,14 @@ export const experiences: Experience[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    title: "WoW Looter",
+    description:
+      "Piattaforma per gilde e community di World of Warcraft Classic: calendario raid, iscrizioni con approvazione del raid leader, soft reserve e DKP con aste. Login con Battle.net (OAuth) e gestione di main e alt sullo stesso account, bot Discord con bacheche e approvazioni interattive, ledger DKP append-only con operazioni atomiche e import/export dagli addon di gioco (Gargul, CLM). In produzione, con test automatici su database reale (PGlite).",
+    tags: ["React 19", "TypeScript", "TanStack Query", "Zustand", "Tailwind CSS", "Hono", "Drizzle", "PostgreSQL", "Battle.net OAuth", "Discord API"],
+    url: "https://wow-looter-frontend.vercel.app/",
+    note: "Accesso con un account Battle.net",
+  },
   {
     title: "Data Analyzer",
     description:
