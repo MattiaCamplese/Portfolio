@@ -12,7 +12,7 @@ export function Hero() {
             Mattia Camplese
           </h1>
           <p className="mt-4 text-xl sm:text-2xl font-medium text-orange-500">
-            Frontend Developer
+            Full Stack Developer
           </p>
           <p className="mt-8 max-w-2xl text-zinc-400 leading-relaxed">
             Sviluppo applicazioni web dall'interfaccia al database: frontend in React e TypeScript, API
