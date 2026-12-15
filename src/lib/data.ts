@@ -31,7 +31,7 @@ export type Education = {
 export const experiences: Experience[] = [
   {
     role: "Frontend Developer — CyberSonar",
-    company: "Digimetrica (per Defsox)",
+    company: "DefSoc",
     location: "Tirocinio",
     period: "Set 2026 — Oggi",
     bullets: [
