@@ -12,14 +12,17 @@ export function Hero() {
             Mattia Camplese
           </h1>
           <p className="mt-4 text-xl sm:text-2xl font-medium text-orange-500">
-            Frontend Developer
+            Full Stack Developer
           </p>
           <p className="mt-8 max-w-2xl text-zinc-400 leading-relaxed">
-            Frontend Developer specializzato in React e TypeScript. Da settembre 2026 sviluppo
-            CyberSonar, piattaforma di cybersecurity in produzione usata da oltre 400 aziende
-            clienti. Lavoro con un flusso di sviluppo assistito da AI, mantenendo il controllo e la
-            revisione del codice prodotto. Dai ruoli operativi porto priorità chiare, attenzione al
-            dettaglio e orientamento alla consegna.
+            Sviluppo applicazioni web dall'interfaccia al database: frontend in React e TypeScript, API
+            serverless su AWS Lambda con Hono, Drizzle e PostgreSQL. Da settembre 2026 lavoro su
+            CyberSonar, piattaforma di cybersecurity in produzione usata da oltre 400 aziende clienti,
+            dove mi sto specializzando sui temi di sicurezza: analisi del rischio dei domini,
+            vulnerabilità, data leak e servizi esposti.
+            Lavoro con un flusso di sviluppo assistito da AI, mantenendo il controllo e la revisione del
+            codice prodotto. Dai ruoli operativi porto priorità chiare, attenzione al dettaglio e
+            orientamento alla consegna.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <a
